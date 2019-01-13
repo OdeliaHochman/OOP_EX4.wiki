@@ -49,4 +49,4 @@ Then we'll run on all the nodes on the graph and see if there are intersections 
 As long as they do not cut the track - we calculate the distance between the nodes and add the nodes to the graph.
 Finally, we will use Dijkstra's algorithm
 
-
+!https://i.imgur.com/ntSSVSW.jpg!
