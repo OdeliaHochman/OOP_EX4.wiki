@@ -1,0 +1,52 @@
+
+algorithm:
+
+The system we build is based on the Dijkstra algorithm.
+
+The algorithm solves the problem of finding the shortest route from point to point in the target graph.
+
+See more about this algorithm in the link below:
+https://he.wikipedia.org/wiki/MediaDownloads 99% D7% 99% D7% A7% D7% A1% D7% 98% D7% A8% D7% 94%
+
+Building an automated system:
+We created a class called: DijkstrasAlgorithm where we create the graph and we created a constructor in which we update the game each time, according to the server.
+
+The constructor of the department receives a list of rectangles.
+
+In constructing the algorithm we used several auxiliary functions that we wrote:
+
+arrRectanglePoint3D - The function returns an array of points containing the corner values of the rectangles + Epsilon. 
+
+arrLines - The function calculates all the sides of the rectangles and the screen (two points to find straight) and returns an array containing all the sides.
+
+intersectsLine - The function checks whether there is a straight line that intersects the path between our player and the fruit and returns a boolean value.
+
+disturbingRectangle - The function checks whether there is a rectangle that can interfere during the route between our player and the fruit and returns a boolean value.
+
+findClosestFruit - The function checks which fruit is closest to our player and returns it.
+
+DisBetweenPixels - A function that calculates a distance between two points in a pixel.
+
+getBestLocationPlayer - The function returns the optimal starting position for our player.
+The optimal position can be either on another Pacman or on a fruit.
+The algorithm checks to see which Pacman has the most Pacman neighbors. In fruit case he also checks the number of neighbors.
+
+Central Function - algo:
+Run as long as there are fruits on the list
+You find the fruit closest to the player (auxiliary function)
+Check if there is a rectangle that interferes
+
+if not:
+We calculate distance between our player and the nearest fruit.
+We're updating our player's position
+Remove the fruit from the list
+
+If so:
+Receive all the points of the corners of the rectangles (auxiliary function)
+Run on the set of points and check:
+As long as the rectangles do not interfere create new nodes from these points and add the points that did not interfere with the new array.
+Then we'll run on all the nodes on the graph and see if there are intersections that intersect our route.
+As long as they do not cut the track - we calculate the distance between the nodes and add the nodes to the graph.
+Finally, we will use Dijkstra's algorithm
+
+
